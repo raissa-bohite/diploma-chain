@@ -1,34 +1,42 @@
-"use client"
+"use client";
 
-import { useState, useEffect } from "react"
-import Link from "next/link"
-import { usePathname, useRouter } from "next/navigation"
-import { Menu, X, LogOut, Home, QrCode, University, Sparkles } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { useState, useEffect } from "react";
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
+import {
+  Menu,
+  X,
+  LogOut,
+  Home,
+  QrCode,
+  University,
+  Sparkles,
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export default function Navbar() {
-  const pathname = usePathname()
-  const router = useRouter()
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
-  const [isUniversityAuth, setIsUniversityAuth] = useState(false)
+  const pathname = usePathname();
+  const router = useRouter();
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isUniversityAuth, setIsUniversityAuth] = useState(false);
 
   useEffect(() => {
-    const auth = localStorage.getItem("university_auth")
-    setIsUniversityAuth(!!auth)
-  }, [pathname])
+    const auth = localStorage.getItem("university_auth");
+    setIsUniversityAuth(!!auth);
+  }, [pathname]);
 
   const handleLogout = () => {
-    localStorage.removeItem("university_auth")
-    setIsUniversityAuth(false)
-    router.push("/")
-  }
+    localStorage.removeItem("university_auth");
+    setIsUniversityAuth(false);
+    router.push("/");
+  };
 
   // Navigation pour l'interface publique
   const publicNavItems = [
     { name: "Accueil", href: "/", icon: Home },
     { name: "Vérification", href: "/verification", icon: QrCode },
     { name: "Universités", href: "/universite/login", icon: University },
-  ]
+  ];
 
   // Navigation pour l'espace université
   const universityNavItems = [
@@ -37,10 +45,11 @@ export default function Navbar() {
     { name: "Soumission Masse", href: "/universite/soumission-masse" },
     { name: "Validation", href: "/universite/validation" },
     { name: "Historique", href: "/universite/historique" },
-  ]
+  ];
 
-  const isUniversitySpace = pathname.startsWith("/universite") && pathname !== "/universite/login"
-  const navItems = isUniversitySpace ? universityNavItems : publicNavItems
+  const isUniversitySpace =
+    pathname.startsWith("/universite") && pathname !== "/universite/login";
+  const navItems = isUniversitySpace ? universityNavItems : publicNavItems;
 
   return (
     <nav className="sticky top-0 z-50 glass-dark backdrop-blur-xl border-b border-white/10 shadow-2xl">
@@ -52,7 +61,9 @@ export default function Navbar() {
                 <Sparkles className="h-8 w-8 text-tech-purple mr-3 animate-pulse" />
                 <div className="absolute inset-0 h-8 w-8 bg-tech-purple/20 rounded-full blur-xl animate-pulse"></div>
               </div>
-              <span className="text-2xl font-bold gradient-text tracking-tight">DiploChain</span>
+              <span className="text-2xl font-bold gradient-text tracking-tight">
+                DiplomaChain
+              </span>
             </Link>
           </div>
 
@@ -72,7 +83,9 @@ export default function Navbar() {
                 {"icon" in item && (
                   <item.icon
                     className={`h-4 w-4 transition-transform duration-300 ${
-                      pathname === item.href ? "scale-110" : "group-hover:scale-110"
+                      pathname === item.href
+                        ? "scale-110"
+                        : "group-hover:scale-110"
                     }`}
                   />
                 )}
@@ -130,8 +143,8 @@ export default function Navbar() {
             {isUniversityAuth && isUniversitySpace && (
               <button
                 onClick={() => {
-                  handleLogout()
-                  setIsMenuOpen(false)
+                  handleLogout();
+                  setIsMenuOpen(false);
                 }}
                 className="block w-full text-left px-4 py-3 rounded-xl text-base font-medium text-white/80 hover:text-white hover:bg-red-500/20 flex items-center gap-3 transition-all duration-300"
               >
@@ -143,5 +156,5 @@ export default function Navbar() {
         </div>
       )}
     </nav>
-  )
+  );
 }

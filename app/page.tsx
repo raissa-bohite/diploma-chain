@@ -1,8 +1,25 @@
-import Image from "next/image"
-import Link from "next/link"
-import { QrCode, Shield, University, Users, CheckCircle, Sparkles, ArrowRight, Zap, Globe, Lock } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import Image from "next/image";
+import Link from "next/link";
+import {
+  QrCode,
+  Shield,
+  University,
+  Users,
+  CheckCircle,
+  Sparkles,
+  ArrowRight,
+  Zap,
+  Globe,
+  Lock,
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 export default function Home() {
   return (
@@ -25,7 +42,9 @@ export default function Home() {
               <div className="space-y-6">
                 <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-tech-purple/10 to-blue-500/10 rounded-full border border-tech-purple/20">
                   <Sparkles className="h-4 w-4 text-tech-purple" />
-                  <span className="text-sm font-medium text-tech-purple">Révolution Blockchain</span>
+                  <span className="text-sm font-medium text-tech-purple">
+                    Révolution Blockchain
+                  </span>
                 </div>
 
                 <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
@@ -33,15 +52,28 @@ export default function Home() {
                   <br />
                   <span className="text-dark-blue">de Confiance</span>
                   <br />
-                  <span className="text-gray-600 text-3xl lg:text-4xl font-normal">pour les Diplômes Ivoiriens</span>
+                  <span className="text-gray-600 text-3xl lg:text-4xl font-normal">
+                    pour les Diplômes Ivoiriens
+                  </span>
                 </h1>
 
                 <p className="text-xl text-gray-600 leading-relaxed max-w-2xl">
                   Une plateforme révolutionnaire qui combine{" "}
-                  <span className="font-semibold text-tech-purple">blockchain</span>,
-                  <span className="font-semibold text-tech-purple"> intelligence artificielle</span> et
-                  <span className="font-semibold text-tech-purple"> QR code</span> pour sécuriser et vérifier
-                  l'authenticité des diplômes universitaires.
+                  <span className="font-semibold text-tech-purple">
+                    blockchain
+                  </span>
+                  ,
+                  <span className="font-semibold text-tech-purple">
+                    {" "}
+                    intelligence artificielle
+                  </span>{" "}
+                  et
+                  <span className="font-semibold text-tech-purple">
+                    {" "}
+                    QR code
+                  </span>{" "}
+                  pour sécuriser et vérifier l'authenticité des diplômes
+                  universitaires.
                 </p>
               </div>
 
@@ -51,7 +83,10 @@ export default function Home() {
                   size="lg"
                   className="bg-gradient-to-r from-tech-purple to-blue-600 hover:from-tech-purple/90 hover:to-blue-600/90 text-white shadow-xl shadow-tech-purple/25 hover:shadow-tech-purple/40 transition-all duration-300 btn-modern group"
                 >
-                  <Link href="/verification" className="flex items-center gap-2">
+                  <Link
+                    href="/verification"
+                    className="flex items-center gap-2"
+                  >
                     Vérifier un Diplôme
                     <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                   </Link>
@@ -73,7 +108,9 @@ export default function Home() {
                 </div>
                 <div className="text-center">
                   <div className="text-3xl font-bold gradient-text">10K+</div>
-                  <div className="text-sm text-gray-600">Diplômes Sécurisés</div>
+                  <div className="text-sm text-gray-600">
+                    Diplômes Sécurisés
+                  </div>
                 </div>
                 <div className="text-center">
                   <div className="text-3xl font-bold gradient-text">99.9%</div>
@@ -105,10 +142,13 @@ export default function Home() {
       <section className="py-20 relative">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16 animate-fadeIn">
-            <h2 className="text-4xl lg:text-5xl font-bold gradient-text mb-6">Deux Interfaces, Un Écosystème</h2>
+            <h2 className="text-4xl lg:text-5xl font-bold gradient-text mb-6">
+              Deux Interfaces, Un Écosystème
+            </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Une solution complète qui connecte les universités, les entreprises et le grand public dans un écosystème
-              de confiance numérique.
+              Une solution complète qui connecte les universités, les
+              entreprises et le grand public dans un écosystème de confiance
+              numérique.
             </p>
           </div>
 
@@ -123,7 +163,9 @@ export default function Home() {
                   </div>
                   <div className="absolute inset-0 bg-gradient-to-br from-tech-purple to-blue-600 rounded-2xl blur-xl opacity-30 animate-pulse"></div>
                 </div>
-                <CardTitle className="text-2xl font-bold text-dark-blue mb-2">Vérification par QR Code</CardTitle>
+                <CardTitle className="text-2xl font-bold text-dark-blue mb-2">
+                  Vérification par QR Code
+                </CardTitle>
                 <CardDescription className="text-gray-600 text-lg">
                   Pour le grand public, institutions et recruteurs
                 </CardDescription>
@@ -135,11 +177,16 @@ export default function Home() {
                     "Vérification blockchain automatique",
                     "Résultats instantanés et fiables",
                   ].map((feature, index) => (
-                    <div key={index} className="flex items-center gap-3 group/item">
+                    <div
+                      key={index}
+                      className="flex items-center gap-3 group/item"
+                    >
                       <div className="bg-gradient-to-r from-validation-green to-green-500 p-1 rounded-full">
                         <CheckCircle className="h-4 w-4 text-white" />
                       </div>
-                      <span className="text-gray-700 group-hover/item:text-gray-900 transition-colors">{feature}</span>
+                      <span className="text-gray-700 group-hover/item:text-gray-900 transition-colors">
+                        {feature}
+                      </span>
                     </div>
                   ))}
                 </div>
@@ -147,7 +194,10 @@ export default function Home() {
                   asChild
                   className="w-full bg-gradient-to-r from-tech-purple to-blue-600 hover:from-tech-purple/90 hover:to-blue-600/90 text-white shadow-lg hover:shadow-xl transition-all duration-300 btn-modern group/btn"
                 >
-                  <Link href="/verification" className="flex items-center justify-center gap-2">
+                  <Link
+                    href="/verification"
+                    className="flex items-center justify-center gap-2"
+                  >
                     Accéder à la Vérification
                     <ArrowRight className="h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />
                   </Link>
@@ -165,7 +215,9 @@ export default function Home() {
                   </div>
                   <div className="absolute inset-0 bg-gradient-to-br from-dark-blue to-purple-600 rounded-2xl blur-xl opacity-30 animate-pulse"></div>
                 </div>
-                <CardTitle className="text-2xl font-bold text-dark-blue mb-2">Espace Universités</CardTitle>
+                <CardTitle className="text-2xl font-bold text-dark-blue mb-2">
+                  Espace Universités
+                </CardTitle>
                 <CardDescription className="text-gray-600 text-lg">
                   Réservé aux établissements d'enseignement supérieur
                 </CardDescription>
@@ -177,11 +229,16 @@ export default function Home() {
                     "Extraction automatique par IA",
                     "Suivi des validations en temps réel",
                   ].map((feature, index) => (
-                    <div key={index} className="flex items-center gap-3 group/item">
+                    <div
+                      key={index}
+                      className="flex items-center gap-3 group/item"
+                    >
                       <div className="bg-gradient-to-r from-validation-green to-green-500 p-1 rounded-full">
                         <CheckCircle className="h-4 w-4 text-white" />
                       </div>
-                      <span className="text-gray-700 group-hover/item:text-gray-900 transition-colors">{feature}</span>
+                      <span className="text-gray-700 group-hover/item:text-gray-900 transition-colors">
+                        {feature}
+                      </span>
                     </div>
                   ))}
                 </div>
@@ -189,7 +246,10 @@ export default function Home() {
                   asChild
                   className="w-full bg-gradient-to-r from-dark-blue to-purple-600 hover:from-dark-blue/90 hover:to-purple-600/90 text-white shadow-lg hover:shadow-xl transition-all duration-300 btn-modern group/btn"
                 >
-                  <Link href="/universite/login" className="flex items-center justify-center gap-2">
+                  <Link
+                    href="/universite/login"
+                    className="flex items-center justify-center gap-2"
+                  >
                     Connexion Université
                     <ArrowRight className="h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />
                   </Link>
@@ -205,9 +265,12 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-br from-slate-50 to-blue-50/50"></div>
         <div className="container mx-auto px-6 relative">
           <div className="text-center mb-16 animate-fadeIn">
-            <h2 className="text-4xl lg:text-5xl font-bold gradient-text mb-6">Comment ça fonctionne</h2>
+            <h2 className="text-4xl lg:text-5xl font-bold gradient-text mb-6">
+              Comment ça fonctionne
+            </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Un processus simple et sécurisé en trois étapes pour garantir l'authenticité de vos diplômes
+              Un processus simple et sécurisé en trois étapes pour garantir
+              l'authenticité de vos diplômes
             </p>
           </div>
 
@@ -243,15 +306,21 @@ export default function Home() {
                 <div className="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 <CardContent className="p-8 relative z-10">
                   <div className="relative mb-6">
-                    <div className={`bg-gradient-to-br ${step.color} p-4 rounded-2xl shadow-lg w-fit`}>
+                    <div
+                      className={`bg-gradient-to-br ${step.color} p-4 rounded-2xl shadow-lg w-fit`}
+                    >
                       <step.icon className="text-white h-8 w-8" />
                     </div>
                     <div
                       className={`absolute inset-0 bg-gradient-to-br ${step.color} rounded-2xl blur-xl opacity-30 animate-pulse`}
                     ></div>
                   </div>
-                  <h3 className="text-xl font-bold text-dark-blue mb-4">{step.title}</h3>
-                  <p className="text-gray-600 leading-relaxed">{step.description}</p>
+                  <h3 className="text-xl font-bold text-dark-blue mb-4">
+                    {step.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {step.description}
+                  </p>
                 </CardContent>
               </Card>
             ))}
@@ -274,9 +343,12 @@ export default function Home() {
 
         <div className="container mx-auto px-6 relative">
           <div className="text-center mb-16 animate-fadeIn">
-            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">Avantages de la Plateforme</h2>
+            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+              Avantages de la Plateforme
+            </h2>
             <p className="text-xl text-white/80 max-w-3xl mx-auto">
-              Une technologie de pointe au service de l'éducation et de la confiance numérique
+              Une technologie de pointe au service de l'éducation et de la
+              confiance numérique
             </p>
           </div>
 
@@ -285,32 +357,42 @@ export default function Home() {
               {
                 icon: Zap,
                 title: "Technologie de pointe",
-                description: "Combinaison unique de blockchain, IA et QR code pour une sécurité maximale.",
+                description:
+                  "Combinaison unique de blockchain, IA et QR code pour une sécurité maximale.",
                 color: "from-yellow-400 to-orange-500",
               },
               {
                 icon: Users,
                 title: "Accessible à tous",
-                description: "Interface simple pour les universités et vérification instantanée pour le grand public.",
+                description:
+                  "Interface simple pour les universités et vérification instantanée pour le grand public.",
                 color: "from-blue-400 to-cyan-500",
               },
               {
                 icon: Lock,
                 title: "Sécurité inviolable",
-                description: "Protection contre la falsification grâce à la technologie blockchain décentralisée.",
+                description:
+                  "Protection contre la falsification grâce à la technologie blockchain décentralisée.",
                 color: "from-green-400 to-emerald-500",
               },
               {
                 icon: Globe,
                 title: "Écosystème complet",
-                description: "Solution end-to-end de la soumission à la vérification des diplômes.",
+                description:
+                  "Solution end-to-end de la soumission à la vérification des diplômes.",
                 color: "from-purple-400 to-pink-500",
               },
             ].map((benefit, index) => (
-              <div key={index} className="group" style={{ animationDelay: `${index * 150}ms` }}>
+              <div
+                key={index}
+                className="group"
+                style={{ animationDelay: `${index * 150}ms` }}
+              >
                 <div className="flex items-start gap-6 p-6 rounded-2xl glass hover:bg-white/10 transition-all duration-300 hover-lift">
                   <div className="relative">
-                    <div className={`bg-gradient-to-br ${benefit.color} p-3 rounded-xl shadow-lg`}>
+                    <div
+                      className={`bg-gradient-to-br ${benefit.color} p-3 rounded-xl shadow-lg`}
+                    >
                       <benefit.icon className="h-6 w-6 text-white" />
                     </div>
                     <div
@@ -341,8 +423,8 @@ export default function Home() {
               Prêt à Révolutionner la Certification ?
             </h2>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Rejoignez l'écosystème DiploChain et participez à la transformation numérique de l'éducation en Côte
-              d'Ivoire.
+              Rejoignez l'écosystème DiplomaChain et participez à la
+              transformation numérique de l'éducation en Côte d'Ivoire.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
@@ -368,5 +450,5 @@ export default function Home() {
         </div>
       </section>
     </div>
-  )
+  );
 }
